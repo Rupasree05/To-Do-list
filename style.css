@@ -1,0 +1,73 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0px;
+    background:linear-gradient(60deg, lightblue,white);
+}
+.container{
+    width: 250px;
+    height: 270px;
+    border: 2px solid black;
+    border-radius: 3px;
+}
+.container h2{
+    padding: 15px;
+}
+.container .input-group{
+    border: 1px solid black;
+    padding: 9px;
+    margin: 9px;
+    border-radius: 10px;
+}
+.container .input-group input{
+    height: 30px;
+    border-radius: 2px;
+}
+.container .input-group button{
+    width: 20%;
+    height: 30px;
+    background-color: black;
+    color: white;
+}
+.task-list {
+    border: 1px solid black;
+    padding: 9px;
+    margin: 9px;
+    border-radius: 10px;
+    height: 130px;
+    
+}
+.task-list li{
+    border: 2px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    background-color: darkgray;
+    font-weight: 50%;
+}
+.container .input-group button{
+    cursor: pointer;
+}
+.task-list{
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    flex-direction: column;
+    cursor: pointer;
+}
+.task-list li{
+    width: 50%;
+    transition: all ease-in 0.8s;
+}
